@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Админ панель</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/limb.png" type="image/x-icon">
+</head>
+
+<body>
+  <header class="header2">
+        <div class="header2-container container">
+            <!-- Логотип -->
+            <div class="header2-logo">
+                <a href="index.html"><img src="assets/img/headlogo.png" alt="Логотип Лимб"></a>
+            </div>
+
+            <!-- Навигация -->
+            <nav class="header2-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+
+            <!-- Бургер для мобилки -->
+            <div class="burger2" id="burger2">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <div class="tabs">
+            <div class="tab active" data-tab="list">Список заказов</div>
+            <div class="tab" data-tab="add">Добавление</div>
+            <div class="tab" data-tab="edit">Редактирование</div>
+            <div class="tab" data-tab="delete">Удаление</div>
+        </div>
+        <div class="tab-content" id="list" style="display: block;">
+            <div><b>Заказы (4)</b></div>
+            <div class="orders-list">
+                <div class="order-card">Имя: Алёна
+                    Телефон: +7666666666
+                    Заказ: Сумка Vortex
+                    Дата: 11.05.2024</div>
+                <div class="order-card">Имя: Алёна
+                    Телефон: +7666666666
+                    Заказ: Сумка Vortex
+                    Дата: 11.05.2024</div>
+                <div class="order-card">Имя: Алёна
+                    Телефон: +7666666666
+                    Заказ: Сумка Vortex
+                    Дата: 16.02.2024</div>
+                <div class="order-card">Имя: Алёна
+                    Телефон: +7666666666
+                    Заказ: Сумка Vortex
+                    Дата: 11.05.2024</div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="add" style="display: none;">
+            <form>
+                <label for="name-add">имя</label>
+                <input type="text" id="name-add" name="name" placeholder="имя" />
+                <label for="cost-add">стоимость</label>
+                <input type="number" id="cost-add" name="cost" placeholder="стоимость" />
+                <label for="desc-add">описание</label>
+                <textarea id="desc-add" name="description" placeholder="описание"></textarea>
+                <button type="submit">Добавить ↑</button>
+            </form>
+        </div>
+
+        <div class="tab-content" id="edit" style="display: none;">
+            <form>
+                <label for="name-edit">название</label>
+                <input type="text" id="name-edit" name="name" placeholder="название" />
+                <label for="cost-edit">стоимость</label>
+                <input type="number" id="cost-edit" name="cost" placeholder="стоимость" />
+                <label for="desc-edit">описание</label>
+                <textarea id="desc-edit" name="description" placeholder="описание"></textarea>
+                <button type="submit">Редактирование ↑</button>
+            </form>
+        </div>
+
+        <div class="tab-content" id="delete" style="display: none;">
+            <div class="delete-list">
+                <div class="delete-item">
+                    Кольцо Крест
+                    <svg viewBox="0 0 448 512">
+                        <path
+                            d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64V96c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16V64c0-17.7-14.3-32-32-32H320l-7.2-14.3c-1.9-3.8-5.7-6.3-10-6.3H148c-4.3 0-8.1 2.5-10 6.3zM53.2 467C49.6 492.3 71.7 512 96 512H352c24.3 0 46.4-19.7 42.8-45L379 152H69l-15.8 315z" />
+                    </svg>
+                </div>
+                <div class="delete-item">
+                    Кольцо Крест
+                    <svg viewBox="0 0 448 512">
+                        <path
+                            d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64V96c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16V64c0-17.7-14.3-32-32-32H320l-7.2-14.3c-1.9-3.8-5.7-6.3-10-6.3H148c-4.3 0-8.1 2.5-10 6.3zM53.2 467C49.6 492.3 71.7 512 96 512H352c24.3 0 46.4-19.7 42.8-45L379 152H69l-15.8 315z" />
+                    </svg>
+                </div>
+                <div class="delete-item">
+                    Кольцо Крест
+                    <svg viewBox="0 0 448 512">
+                        <path
+                            d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64V96c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16V64c0-17.7-14.3-32-32-32H320l-7.2-14.3c-1.9-3.8-5.7-6.3-10-6.3H148c-4.3 0-8.1 2.5-10 6.3zM53.2 467C49.6 492.3 71.7 512 96 512H352c24.3 0 46.4-19.7 42.8-45L379 152H69l-15.8 315z" />
+                    </svg>
+                </div>
+                <div class="delete-item">
+                    Кольцо Крест
+                    <svg viewBox="0 0 448 512">
+                        <path
+                            d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64V96c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16V64c0-17.7-14.3-32-32-32H320l-7.2-14.3c-1.9-3.8-5.7-6.3-10-6.3H148c-4.3 0-8.1 2.5-10 6.3zM53.2 467C49.6 492.3 71.7 512 96 512H352c24.3 0 46.4-19.7 42.8-45L379 152H69l-15.8 315z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+    </div>
+      <footer class="footer">
+    <div class="footer-container container">
+      <div class="footer-logo">
+        <img src="assets/img/headlogo.png" alt="Логотип Лимб">
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">о нас</a>
+        <a href="catalog.html">каталог</a>
+        <a href="vhod.html">вход</a>
+        <a href="reg.html">регистрация</a>
+      </nav>
+      <div class="footer-info">
+        <p>Разработала: Сватова Дарина</p>
+        <p>Казань, ул. Крылатых, 999</p>
+        <p>Телефон: +7 (123) 456-78-90</p>
+        <p>Email: <a href="mailto:limb@gmail.com">limb@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Лимб. Все права защищены.</p>
+    </div>
+  </footer>
+
+    <script>
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                document.querySelectorAll('.tab-content').forEach(tc => tc.style.display = 'none');
+                document.getElementById(tab.dataset.tab).style.display = 'block';
+            });
+        });
+    </script>
+     <script>
+        const burger2 = document.getElementById('burger2');
+        const header2 = document.querySelector('.header2');
+
+        burger2.addEventListener('click', () => {
+            header2.classList.toggle('open');
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=393, initial-scale=1" />
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/limb.png" type="image/x-icon">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <header class="header2">
+        <div class="header2-container container">
+            <!-- Логотип -->
+            <div class="header2-logo">
+                <a href="index.html"><img src="assets/img/headlogo.png" alt="Логотип Лимб"></a>
+            </div>
+
+            <!-- Навигация -->
+            <nav class="header2-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+
+            <!-- Бургер для мобилки -->
+            <div class="burger2" id="burger2">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="bag container">
+        <div class="bagimg">
+            <img src="assets/img/r3.png" alt="">
+        </div>
+        <div class="bagabout">
+            <span class="title-normal">кольцо</span>
+            <span class="title-special">КРЕСТ</span>
+            <p>цена: 5000 P</p>
+            <div class="amountbag">
+                <button>+</button>
+                <p>1</p>
+                <button>-</button>
+            </div>
+            <a href="#">удалить</a>
+        </div>
+    </div>
+    <div class="linebag container"></div>
+    <div class="totalbag container">
+        <p>Итого: 5000 Р</p>
+        <a href="pay.html"><button>оплатить</button></a>
+    </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-logo">
+                <img src="assets/img/headlogo.png" alt="Логотип Лимб">
+            </div>
+            <nav class="footer-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+            <div class="footer-info">
+                <p>Разработала: Сватова Дарина</p>
+                <p>Казань, ул. Крылатых, 999</p>
+                <p>Телефон: +7 (123) 456-78-90</p>
+                <p>Email: <a href="mailto:limb@gmail.com">limb@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Лимб. Все права защищены.</p>
+        </div>
+    </footer>
+    <script>
+        const burger2 = document.getElementById('burger2');
+        const header2 = document.querySelector('.header2');
+
+        burger2.addEventListener('click', () => {
+            header2.classList.toggle('open');
+        });
+    </script>
+</body>
+
+</html>

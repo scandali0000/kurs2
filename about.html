@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Лимб</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="shortcut icon" href="assets/img/limb.png" type="image/x-icon">
+</head>
+<body>
+   <header class="header2">
+        <div class="header2-container container">
+            <!-- Логотип -->
+            <div class="header2-logo">
+                 <a href="index.html"><img src="assets/img/headlogo.png" alt="Логотип Лимб"></a>
+            </div>
+
+            <!-- Навигация -->
+            <nav class="header2-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+
+            <!-- Бургер для мобилки -->
+            <div class="burger2" id="burger2">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+  <main class="about-container1">
+    <div class="about-intro1">
+      <span>Лимб —</span>
+      <span>это место между светом и тьмой,</span>
+      <span>между мыслью и молчанием.</span>
+      <span>Что значит быть в равновесии?</span>
+    </div>
+
+    <div class="about-text1">
+      <p>Мы создаём украшения не для того, чтобы украсить — а чтобы напомнить. О состоянии покоя, о связи между формой и внутренним содержанием. Каждое изделие — это граница, за которой начинается осознание своей сути.</p>
+      <p><strong>“Лимб”</strong> — это не только имя бренда, но и пространство, где время замедляется. Здесь нет крайностей — только баланс.</p>
+      <p>Все изделия изготавливаются вручную в нашей мастерской. Мы используем только локальные материалы и поддерживаем ремесленные традиции, сочетая их с современной геометрией и мрачной эстетикой.</p>
+      <p>Доставка осуществляется исключительно <strong>Почтой России</strong>. Мы верим, что ожидание — часть ритуала. Пусть каждый заказ становится путешествием.</p>
+    </div>
+
+    <div class="about-gallery">
+      <div class="about-gallery-item">
+        <img src="assets/img/ab1.jpg" alt="украшения Лимб">
+        <div class="about-gallery-caption">Процесс</div>
+      </div>
+      <div class="about-gallery-item">
+        <img src="assets/img/ab2.jpg" alt="процесс изготовления">
+        <div class="about-gallery-caption">визуал</div>
+      </div>
+      <div class="about-gallery-item">
+        <img src="assets/img/ab3.jpg" alt="бренд лимб">
+        <div class="about-gallery-caption">лимб</div>
+      </div>
+    </div>
+  </main>
+<footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-logo">
+                <img src="assets/img/headlogo.png" alt="Логотип Лимб">
+            </div>
+            <nav class="footer-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+            <div class="footer-info">
+                <p>Разработала: Сватова Дарина</p>
+                <p>Казань, ул. Крылатых, 999</p>
+                <p>Телефон: +7 (123) 456-78-90</p>
+                <p>Email: <a href="mailto:limb@gmail.com">limb@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Лимб. Все права защищены.</p>
+        </div>
+    </footer>
+    <!-- FOOTER -->
+    <script>
+        const burger2 = document.getElementById('burger2');
+        const header2 = document.querySelector('.header2');
+
+        burger2.addEventListener('click', () => {
+            header2.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

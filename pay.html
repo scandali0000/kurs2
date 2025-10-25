@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Оплата заказа — Лимб</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/limb.png4" type="image/x-icon">
+
+</head>
+<header class="header2">
+  <div class="header2-container container">
+    <!-- Логотип -->
+    <div class="header2-logo">
+       <a href="index.html"><img src="assets/img/headlogo.png" alt="Логотип Лимб"></a>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="header2-nav">
+      <a href="about.html">о нас</a>
+      <a href="catalog.html">каталог</a>
+      <a href="vhod.html">вход</a>
+      <a href="reg.html">регистрация</a>
+    </nav>
+
+    <!-- Бургер для мобилки -->
+    <div class="burger2" id="burger2">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+<body>
+    <main class="pay-container" role="main">
+        <section class="pay-info" aria-labelledby="payTitle">
+            <h1 id="payTitle" class="pay-title">Оплата заказа</h1>
+
+            <form id="paymentForm" class="pay-form" novalidate>
+                <label for="name">Имя</label>
+                <div class="field-row">
+                    <input id="name" name="name" type="text" placeholder="Ваше имя" required>
+                    <div id="err-name" class="error">Введите имя</div>
+                </div>
+
+                <label for="email">Email</label>
+                <div class="field-row">
+                    <input id="email" name="email" type="email" placeholder="example@mail.ru" required>
+                    <div id="err-email" class="error">Неверный email</div>
+                </div>
+
+                <label for="phone">Телефон</label>
+                <div class="field-row">
+                    <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" inputmode="tel" required>
+                    <div id="err-phone" class="error">Неверный телефон</div>
+                </div>
+
+                <label for="addr">Адрес доставки</label>
+                <div class="field-row">
+                    <input id="addr" name="addr" type="text" placeholder="Город, улица, дом, кв." required>
+                    <div id="err-addr" class="error">Введите адрес доставки</div>
+                </div>
+
+                <label for="method">Способ оплаты</label>
+                <div class="field-row">
+                    <select id="method" name="method" required>
+                        <option value="" disabled selected>Выберите способ</option>
+                        <option value="card">Банковская карта</option>
+                        <option value="sbp">СБП</option>
+                        <option value="cod">При получении</option>
+                    </select>
+                    <div id="err-method" class="error">Выберите способ оплаты</div>
+                </div>
+
+                <div class="card-section" aria-labelledby="cardTitle">
+                    <h3 id="cardTitle">Данные карты</h3>
+
+                    <label for="cardNumber">Номер карты</label>
+                    <div class="field-row">
+                        <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" maxlength="23"
+                            placeholder="0000 0000 0000 0000" autocomplete="cc-number" required>
+                        <div id="err-cardNumber" class="error">Неверный номер карты</div>
+                    </div>
+
+                    <div class="card-fields">
+                        <div>
+                            <label for="cardExp">Срок (MM/ГГ)</label>
+                            <div class="field-row">
+                                <input id="cardExp" name="cardExp" type="text" inputmode="numeric" maxlength="5"
+                                    placeholder="MM/ГГ" autocomplete="cc-exp" required>
+                                <div id="err-cardExp" class="error">Неверный срок</div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="cardCVC">CVC</label>
+                            <div class="field-row">
+                                <input id="cardCVC" name="cardCVC" type="text" inputmode="numeric" maxlength="3"
+                                    placeholder="CVC" autocomplete="cc-csc" required>
+                                <div id="err-cardCVC" class="error">Неверный CVC</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" id="payBtn" class="pay-btn">Оплатить заказ</button>
+            </form>
+        </section>
+
+        <aside class="pay-summary" aria-labelledby="summaryTitle">
+            <h2 id="summaryTitle" style="margin:0 0 8px 0; font-size:18px;">Ваш заказ</h2>
+            <div class="product-preview">
+                <img src="assets/img/r3.png" alt="Кольцо Крест">
+                <div class="product-info">
+                    <div class="title-normal2">кольцо</div>
+                    <div class="title-special2">КРЕСТ</div>
+                    <div style="color:#444; margin-top:6px">Цена: <strong>5000 ₽</strong></div>
+                </div>
+            </div>
+
+            <div class="sum-item"><span>Товар</span><span>5000 ₽</span></div>
+            <div class="sum-item"><span>Доставка</span><span>Бесплатно</span></div>
+            <div class="total"><span>Итого</span><span>5000 ₽</span></div>
+        </aside>
+    </main>
+<footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-logo">
+                <img src="assets/img/headlogo.png" alt="Логотип Лимб">
+            </div>
+            <nav class="footer-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+            <div class="footer-info">
+                <p>Разработала: Сватова Дарина</p>
+                <p>Казань, ул. Крылатых, 999</p>
+                <p>Телефон: +7 (123) 456-78-90</p>
+                <p>Email: <a href="mailto:limb@gmail.com">limb@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Лимб. Все права защищены.</p>
+        </div>
+    </footer>
+    <script>
+        const burger2 = document.getElementById('burger2');
+        const header2 = document.querySelector('.header2');
+
+        burger2.addEventListener('click', () => {
+            header2.classList.toggle('open');
+        });
+    </script>
+    <script>
+        // --- Утилиты валидации ---
+        function onlyDigits(str) { return str.replace(/\D/g, ''); }
+
+        // Luhn algorithm для проверки номера карты
+        function luhnCheck(cardNumberDigits) {
+            // cardNumberDigits — строка только цифр
+            let sum = 0;
+            let shouldDouble = false;
+            for (let i = cardNumberDigits.length - 1; i >= 0; i--) {
+                let d = parseInt(cardNumberDigits.charAt(i), 10);
+                if (shouldDouble) {
+                    d = d * 2;
+                    if (d > 9) d = d - 9;
+                }
+                sum += d;
+                shouldDouble = !shouldDouble;
+            }
+            return sum % 10 === 0;
+        }
+
+        function validateCardNumber(value) {
+            const digits = onlyDigits(value);
+            if (digits.length < 13 || digits.length > 19) return false;
+            return luhnCheck(digits);
+        }
+
+        function validateExpiry(value) {
+            // ожидаем MM/YY
+            if (!/^\d{2}\/\d{2}$/.test(value)) return false;
+            const parts = value.split('/');
+            const mm = parseInt(parts[0], 10);
+            const yy = parseInt(parts[1], 10);
+            if (mm < 1 || mm > 12) return false;
+            // сравнить с текущей датой
+            const now = new Date();
+            const currentYear = now.getFullYear() % 100; // последние 2 цифры
+            const currentMonth = now.getMonth() + 1;
+            if (yy < currentYear) return false;
+            if (yy === currentYear && mm < currentMonth) return false;
+            return true;
+        }
+
+        function validateCVC(value) {
+            return /^\d{3}$/.test(value);
+        }
+
+        function validateEmail(value) {
+            // простая, но рабочая проверка
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+        }
+
+        function validatePhone(value) {
+            const digits = onlyDigits(value);
+            // русские номера обычно 11 цифр (7XXXXXXXXXX) или 10 без кодa
+            return digits.length === 11 || digits.length === 10;
+        }
+
+        // --- форматирование полей в реальном времени ---
+        const cardNumberEl = document.getElementById('cardNumber');
+        const cardExpEl = document.getElementById('cardExp');
+        const cardCVCEl = document.getElementById('cardCVC');
+        const phoneEl = document.getElementById('phone');
+
+        cardNumberEl.addEventListener('input', (e) => {
+            const pos = cardNumberEl.selectionStart;
+            let digits = onlyDigits(cardNumberEl.value).slice(0, 19);
+            // вставляем пробелы каждые 4 цифры
+            const groups = [];
+            for (let i = 0; i < digits.length; i += 4) groups.push(digits.substr(i, 4));
+            const formatted = groups.join(' ');
+            cardNumberEl.value = formatted;
+            // попытка сохранить позицию курсора (простая)
+            cardNumberEl.selectionEnd = Math.min(pos, cardNumberEl.value.length);
+        });
+
+        cardExpEl.addEventListener('input', () => {
+            let v = onlyDigits(cardExpEl.value).slice(0, 4);
+            if (v.length >= 3) {
+                v = v.slice(0, 2) + '/' + v.slice(2);
+            }
+            cardExpEl.value = v;
+        });
+
+        cardCVCEl.addEventListener('input', () => {
+            cardCVCEl.value = onlyDigits(cardCVCEl.value).slice(0, 3);
+        });
+
+        phoneEl.addEventListener('input', () => {
+            // простой формат +7 (___) ___-__-__
+            let d = onlyDigits(phoneEl.value);
+            if (d.startsWith('8')) d = '7' + d.slice(1); // нормализуем 8 -> 7
+            if (d.length > 11) d = d.slice(0, 11);
+            let out = '';
+            if (d.length > 0) out = '+' + d[0];
+            if (d.length > 1) out += ' (' + (d.slice(1, 4) || '');
+            if (d.length >= 4) out += ') ' + d.slice(4, 7);
+            if (d.length >= 7) out += '-' + d.slice(7, 9);
+            if (d.length >= 9) out += '-' + d.slice(9, 11);
+            phoneEl.value = out;
+        });
+
+        // --- обработка submit с валидацией ---
+        const form = document.getElementById('paymentForm');
+        const payBtn = document.getElementById('payBtn');
+
+        function showError(id, msg) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.textContent = msg;
+            el.classList.add('visible');
+        }
+        function hideError(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.remove('visible');
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            // прячем все ошибки
+            ['err-name', 'err-email', 'err-phone', 'err-addr', 'err-method', 'err-cardNumber', 'err-cardExp', 'err-cardCVC'].forEach(hideError);
+
+            let ok = true;
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const addr = document.getElementById('addr').value.trim();
+            const method = document.getElementById('method').value;
+            const cardNumber = document.getElementById('cardNumber').value.trim();
+            const cardExp = document.getElementById('cardExp').value.trim();
+            const cardCVC = document.getElementById('cardCVC').value.trim();
+
+            if (!name) { showError('err-name', 'Введите имя'); ok = false; }
+            if (!validateEmail(email)) { showError('err-email', 'Неверный email'); ok = false; }
+            if (!validatePhone(phone)) { showError('err-phone', 'Неверный телефон'); ok = false; }
+            if (!addr) { showError('err-addr', 'Введите адрес'); ok = false; }
+            if (!method) { showError('err-method', 'Выберите способ оплаты'); ok = false; }
+
+            // если выбран не card, то не проверяем данные карты
+            if (method === 'card') {
+                if (!validateCardNumber(cardNumber)) { showError('err-cardNumber', 'Проверьте номер карты'); ok = false; }
+                if (!validateExpiry(cardExp)) { showError('err-cardExp', 'Проверьте срок (MM/ГГ)'); ok = false; }
+                if (!validateCVC(cardCVC)) { showError('err-cardCVC', 'CVC должен быть 3 цифры'); ok = false; }
+            }
+
+            if (!ok) {
+                // прокрутить к первой видимой ошибке
+                const firstErr = document.querySelector('.error.visible');
+                if (firstErr) firstErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            // всё ок — показываем анимацию загрузки
+            payBtn.classList.add('loading');
+            payBtn.disabled = true;
+
+            // имитация обращения к платежному шлюзу
+            setTimeout(() => {
+                payBtn.classList.remove('loading');
+                payBtn.disabled = false;
+                payBtn.textContent = '✅ Оплата прошла успешно!';
+                // здесь можно редиректить или открывать модалку
+                setTimeout(() => { payBtn.textContent = 'Оплатить заказ'; }, 3000);
+            }, 2200);
+        });
+
+        // прячем ошибку при вводе
+        ['name', 'email', 'phone', 'addr', 'method', 'cardNumber', 'cardExp', 'cardCVC'].forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.addEventListener('input', () => {
+                const err = 'err-' + id;
+                hideError(err);
+            });
+        });
+
+        // переключение: если пользователь выбрал "при получении" — скрываем карточные поля визуально (но не удаляем)
+        const methodEl = document.getElementById('method');
+        methodEl.addEventListener('change', () => {
+            const cardSection = document.querySelector('.card-section');
+            if (methodEl.value !== 'card') {
+                cardSection.style.opacity = '0.6';
+                cardSection.style.pointerEvents = 'none';
+            } else {
+                cardSection.style.opacity = '1';
+                cardSection.style.pointerEvents = 'auto';
+            }
+        });
+    </script>
+</body>
+
+</html>

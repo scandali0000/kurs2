@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=393, initial-scale=1" />
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/limb.png" type="image/x-icon">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <header class="header2">
+        <div class="header2-container container">
+            <!-- Логотип -->
+            <div class="header2-logo">
+                <a href="index.html"><img src="assets/img/headlogo.png" alt="Логотип Лимб"></a>
+            </div>
+
+            <!-- Навигация -->
+            <nav class="header2-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+
+            <div class="burger2" id="burger2">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <div class="reg-flex container">
+        <div class="reg-img">
+            <img src="assets/img/reg.png" alt="Логотип Лимб" />
+        </div>
+        <div class="reg-form-wrap">
+            <div class="reg-form-title">Мой профиль</div>
+            <form class="reg-form">
+                <p>Имя</p>
+                <input type="text" placeholder="Имя" autocomplete="name" />
+                <p>Email</p>
+                <input type="email" placeholder="Email" autocomplete="email" />
+                <p>Телефон</p>
+                <input type="password" placeholder="Пароль" autocomplete="new-password" />
+                <button type="submit">Сохранить изменения</button>
+            </form>
+            <div class="ord-title">Мои заказы</div>
+            <div class="myorders">
+                <div class="imgord"><img src="assets/img/r2.png" alt=""></div>
+                <div class="abord">
+                    <span class="title-normal2">кольцо</span>
+                    <span class="title-special2">КРЕСТ</span>
+                    <p>цена: 5000 P</p>
+                    <p class="obr">в обработке</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-logo">
+                <img src="assets/img/headlogo.png" alt="Логотип Лимб">
+            </div>
+            <nav class="footer-nav">
+                <a href="about.html">о нас</a>
+                <a href="catalog.html">каталог</a>
+                <a href="vhod.html">вход</a>
+                <a href="reg.html">регистрация</a>
+            </nav>
+            <div class="footer-info">
+                <p>Разработала: Сватова Дарина</p>
+                <p>Казань, ул. Крылатых, 999</p>
+                <p>Телефон: +7 (123) 456-78-90</p>
+                <p>Email: <a href="mailto:limb@gmail.com">limb@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Лимб. Все права защищены.</p>
+        </div>
+    </footer>
+    <script>
+        const burger2 = document.getElementById('burger2');
+        const header2 = document.querySelector('.header2');
+
+        burger2.addEventListener('click', () => {
+            header2.classList.toggle('open');
+        });
+    </script>
+</body>
+
+</html>
